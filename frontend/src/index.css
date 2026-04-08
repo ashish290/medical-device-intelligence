@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0f1117] text-slate-100 font-sans antialiased;
+  }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-[#1e2130]; }
+  ::-webkit-scrollbar-thumb { @apply bg-[#4f46e5] rounded; }
+  ::-webkit-scrollbar-corner { @apply bg-[#1e2130]; }
+}
+
+@layer components {
+  /* Cards */
+  .card { 
+    @apply bg-[#1e2130] rounded-xl border border-[#2d3748] p-6 shadow-lg; 
+  }
+  
+  /* Buttons */
+  .btn-primary { 
+    @apply bg-indigo-500 hover:bg-indigo-600 text-white px-4 py-2 rounded-lg transition-all shadow shadow-indigo-500/20 active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 font-medium; 
+  }
+  .btn-secondary { 
+    @apply bg-[#252840] hover:bg-[#2d3748] text-slate-300 px-4 py-2 rounded-lg transition-all border border-[#2d3748] active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 font-medium; 
+  }
+  
+  /* Form Inputs */
+  .input { 
+    @apply bg-[#0f1117] border border-[#2d3748] text-slate-100 rounded-lg px-3 py-2 w-full focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all placeholder:text-slate-500; 
+  }
+  
+  /* Badges */
+  .badge-high { 
+    @apply bg-red-500/10 text-red-400 border border-red-500/20 px-2.5 py-0.5 rounded-full text-xs font-medium whitespace-nowrap; 
+  }
+  .badge-medium { 
+    @apply bg-yellow-500/10 text-yellow-400 border border-yellow-500/20 px-2.5 py-0.5 rounded-full text-xs font-medium whitespace-nowrap; 
+  }
+  .badge-low { 
+    @apply bg-green-500/10 text-green-400 border border-green-500/20 px-2.5 py-0.5 rounded-full text-xs font-medium whitespace-nowrap; 
+  }
+  .badge-unknown { 
+    @apply bg-slate-500/10 text-slate-400 border border-slate-500/20 px-2.5 py-0.5 rounded-full text-xs font-medium whitespace-nowrap; 
+  }
+}
